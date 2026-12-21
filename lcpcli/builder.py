@@ -683,7 +683,7 @@ class Layer:
                             mapping.csvs[aname].writerow([nlab, lab])
                         alookup[lab] = nlab
                         lab_ids.append(nlab)
-                    nlabels = int(aopts.get("nlabels", len(alookup)))
+                    nlabels = len(alookup)
                     aopts["nlabels"] = len(alookup)
                     bits = ["1" if n in lab_ids else "0" for n in range(nlabels)]
                     val = "".join(b for b in reversed(bits))
