@@ -684,7 +684,7 @@ class Layer:
                         alookup[lab] = nlab
                         lab_ids.append(nlab)
                     nlabels = len(alookup)
-                    aopts["nlabels"] = len(alookup)
+                    aopts["nlabels"] = nlabels
                     bits = ["1" if n in lab_ids else "0" for n in range(nlabels)]
                     val = "".join(b for b in reversed(bits))
                 else:
